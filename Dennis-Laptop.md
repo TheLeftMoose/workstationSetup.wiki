@@ -2,9 +2,21 @@
 
 ## Apps installed
 - chrome
+- VLC
+- AceStream
+- VS code
+- docker
+- docker-compose
+
+## SSH keys
 
 
 ## Addons
-- Variety
+- Variety (https://launchpad.net/variety)
   - baggrunds skifter
- 
+- Solaar
+  - logitech
+
+## Gode configs
+- 
+
