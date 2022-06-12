@@ -7,8 +7,23 @@
 - VS code
 - docker
 - docker-compose
+- balenaEtcher
+- blender
+- gparted
+
+
+### Kommunikation
+- Signal
+- Keybase
+- Discord
 
 ## SSH keys
+
+## Code stuff
+- python3
+- Golang
+- powershell
+- dotnet core
 
 
 ## Addons
