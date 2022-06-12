@@ -63,7 +63,15 @@
 - COmpizConfig
 
 ## Configs
-- 
+- nfs mounted til /nfs
+
+### /etc/fstab
+
+add
+`#home drives
+192.168.1.100:/home     /nfs/home       nfs    auto  0  0
+192.168.1.100:/data     /nfs/data       nfs    auto  0  0
+`
 
 ### Print
 - hardcoded hjemmeprinter
